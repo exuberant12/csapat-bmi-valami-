@@ -1,0 +1,15 @@
+Ryder Lawrence, Mountain Bike, Captain, 45, 12, 31, 42, -1
+Ainsley Wolf, Mountain Bike, Sergeant, 25, 6, 14, 18, 1300
+Mary McLarnon, Mountain Bike, Sergeant, 14, 2, 5, 12, -1
+Taylor Ostgaard, Mountain Bike, Sergeant, 64, 5, 15, 35, 5500
+Alyana Van Horn, Mountain Bike, Sergeant, 35, 1, 2, 7, 3800
+Jade Savage, Mountain Bike, Sergeant, 30, 1, 4, 12, 1200
+Sara Ligman, Mountain Bike, Captain, 70, 15, 43, 62, -1
+Connor Knipscheer, Mountain Bike, Captain, 44, 10, 21, 31, -1
+Peyton Lee, Mountain Bike, Sergeant, 23, 3, 10, 17, 3900
+Tyler Wagoner, Mountain Bike, Sergeant, 85, 27, 56, 82, 831
+Carson Morgan, Mountain Bike, Sergeant, 197, 17, 38, 93, 943
+Sitota Larocque, Mountain Bike, Private, 37, 5, 15, 37, -1
+Alpine Leonard, Mountain Bike, Private, 20, 3, 5, 12, -1
+Connor Clifford, Mountain Bike, Private, 327, 49, 171, 287, 29800
+Takacs Kristof, Mountain Bike, Captain, 417, 67, 69, 369, -1
